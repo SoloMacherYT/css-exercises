@@ -1,1 +1,12 @@
 /* Add CSS Styling */
+.click{
+    background: #000;
+    color: white;
+}
+.no-click{
+    background: yellow;
+}
+.click, .no-click{
+    font-size: 28px;
+    font-family:Helvetica,'Times New Roman', sans-serif;
+}
